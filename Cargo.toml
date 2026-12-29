@@ -8,4 +8,7 @@ repository = "https://github.com/SuperInstance/genetic-search"
 keywords = ["genetic-algorithm", "optimization", "evolutionary", "algorithms"]
 categories = ["algorithms", "science"]
 
+homepage = "https://github.com/SuperInstance/genetic-search"
+documentation = "https://docs.rs/genetic-search"
+readme = "README.md"
 [dependencies]
